@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--
+    CSS-Cascading Style Sheets
+    Cascading--means pouring or flowing
+    style--properities
+    sheets--doc
+    CSS-- it is used to describe the presentation of a html document
+    it deals with colors,texts,fonts,backgrounds,animations,layout,and media queries(Responsible that means it can be visible in any device like phone,tab,laptop,computer)
+
+    How to insert css
+    1)inline css
+       Styles are added to the html element itself by using style attribute 
+       <h1 style='color:red;'>inline content</h1>
+    2)internal css
+       styles are added to the html document using style tag in head section
+       <style>
+
+       </style>
+       selectors
+       it is used to target the html elemnets for applying styles.
+
+       syntax
+       selector{
+       declaration
+       property:value;
+       }
+       eg:h2{
+       color:green;
+       }
+    3)external css
+     in external css styles are defined in external file that  has .css extension and linked with link tag
+
+     High Specificity--High Precedence
+     inline having high specificity
+     based on how we define--preferred internal
+     then extrenal
+
+     types of selectors
+     1.Simple Selectors
+        a)Element selector or tag name selector
+        styles will be applied based on a element.
+
+        h1{
+        color:red;
+        }
+
+        b)class selector
+        it is denoted with .classname
+        it is used to apply styles to the multiple elements.
+        we can take multiple names in classname
+        class="title1 title2 title3"
+        c)id selector
+        it is denoted by #idname
+        it is used to apply styles uniquely to the element.
+        #j1{
+        color:blue;
+        }
+     2.Combinators
+     3.Pseudo Calss
+     4.Attribute
+
+     specificity in selectors
+     1)id having high specificity
+     2)class having high
+     3)tagname
+
+     Box Model
+     --it describes the presentation of an element
+     it contains four components
+
+     1)content
+     width
+     height
+     width:50%;
+     height:200px;
+
+     2)padding
+     it is the space around the content
+     padding:20px;
+     padding:10px 20px 30px 40px;
+            top  right bottom left
+     padding: 10px    20px            30px
+              top  right/left     bottom
+    padding : 10px       20px
+             top/bottom  right/left
+
+     3)Border
+     it is the line around the padding
+     border:1px solid black;
+     1px--pixels; solid--style; black--color;
+
+     style--solid
+            dotted
+            dashed
+            double
+            inset
+            outset
+            ridge
+            groove
+            none--to remove the border around the content
+    border-radius:20px;
+
+    3)Margin:
+    it is the space around the element or between the elements.
+
+
+    -->
+     
+    <style>
+        h2{
+            color:red;
+        }
+        .title{
+            color:green;
+            background:yellow;
+            width:50%;
+            height:200px;
+            padding:10px 20px 30px 40px;
+            padding:10px 20px 30px;
+            padding:10px 20px;
+            border:5px dashed black;
+            border-radius:20px;
+            border-radius:50%;
+            text-align:center;
+            margin:10px;
+            margin:10px 20px 30px 40px;
+            margin:10px 20px 30px;
+            margin:10px 20px;
+            border:10px dashed pink;
+            border-radius:20px;
+            margin:40px 30px 20px 10px;
+            margin:50px 30px;
+            display:inline-block;
+            background-image:url('https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg');
+            background-repeat:no-repeat;
+            background-size:cover;
+            background-size:contain;
+            background-size:100% 100%;
+            /*background-attachment:fixed; */
+            
+        }
+        #j1{
+            color:blue;
+            display:inline-block;
+        }
+        div{
+            color:brown;
+            background:lightblue;
+            width:75%;
+            padding:30px;
+            border:30px;
+            border-radius:10px;
+            margin:40px;
+            text-align:center;
+        }
+        span{
+            background:red;
+            /* for inline element width,height and margin top and bottom will not be applied */
+            width:100px;
+            height:100px;
+            padding:20px;
+            margin:20px;
+            display:inline-block;
+            /* display:inline-block;----it will behave like a inline but take properties like block level.*/
+        }
+     </style>
+     <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+    <div>Block Level <span>inline element</span> Content</div>
+    <h2>Element Selector</h2>
+    <h1 class="title title1">Classname Selector</h1>
+    <h3 class="title" id="j1">Id selector</h1>
+    <h1 class="title title1">Classname Selector</h1>
+    <h3 class="title" id="j1">Id selector</h1>
+    <h1 class="title title1">Classname Selector</h1>
+    <h3 class="title" id="j1">Id selector</h1>
+    <h1 class="title title1">Classname Selector</h1>
+    <h3 class="title" id="j1">Id selector</h1>
+        
+    
+</body>
+
+</html>
