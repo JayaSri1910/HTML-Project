@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*
+        Combinators: it is used to apply styles based on a relation.
+        children selector -- it is used to apply styles to the direct child.
+        header>button>a
+        descendent selector--it is used to apply styles to all childs
+        header button
+
+        Universal selector
+        -- it is used apply styles to every element.
+        *{border:1px solid red}
+
+        boiler palte code
+        *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        }
+
+        > background:linear-gradient -- if you give like this it shows mixing of two colors in the background.
+        rgba--r-red;g-green;b-blue;a-transparency color that how the background appears like dull or attractive.
+
+        Text Properities
+        1)text-align:center left right
+        2)text-shadow:hoffset voffset blurradius  width color
+        text-shadow:1px 1px 1px 4px black
+        3)box-shadow: hoffset voffset blurradius  width color
+        box-shadow:1px 1px 1px 4px black
+
+        Font Properities
+        1)font-family:cursive;
+        2)font-size:2rem;
+        3)font-weight:100-900;(range:100 to 900)
+        
+        Animations
+        For Suppose we want apply for card then take
+        card:hover
+        1)transform:translate(0px,-20px)
+        -- it means 0px-->x-axis; -20px-->y-axis
+        --10px 10px means move horizontally for 10px and vertically for 10px
+        --suppose you give like -10px -20px then it moves left and top
+        --that minus sign top and left; positive signs bottom and right
+
+        2)transform:rotate(20px)
+        --it means it rotates for an angle
+
+        3)transform:scale(20px)
+        --whenever you tap on that card it appears in big size
+        transform:scale:(-10px)
+        --whenever you tap on that card it appears in small size
+
+
+        
+
+        */
+       *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        }
+        header,footer{
+            background:rgba(0, 0, 139, 0.765);
+            text-align:center;
+            padding:10px;
+        }
+        header>button{
+            color:white;
+            background:blue;
+            padding:20px;
+            border-radius:10px;
+            margin:10px;
+    }
+    .s1{
+        text-align:center;
+        background:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('https://miro.medium.com/v2/resize:fit:1400/0*yvzus6-VRpW1_Tv8');
+        height:300px;
+        background-size:100% 100%;
+        color:white;
+        padding:150px 20px;
+    }
+
+    .s2{
+        text-align:center;
+        padding:100px;
+
+    }
+
+    .box{
+        width:100px;
+        height:100px;
+        color:white;
+        display:inline-block;
+        margin:10px;
+        border-radius:10px;
+        padding:30px;
+        box-shadow:0px 0px 4px 0px rgba(0,0,0,0.65);
+    }
+    .s3{
+        padding:100px;
+        background:whitesmoke;
+        text-align:center;
+    }
+    .card{
+        padding:30px;
+        margin:10px;
+        display:inline-block;
+        width:30%;
+        background:white;
+        border:2px solid blue;
+        border-radius:10px;
+        transition:all 1s;
+    }
+    .card:hover{
+        transform:translate(0px,-20px)
+    }
+    .s4{
+        width:80%;
+        margin:auto;
+        text-align:center;
+
+    }
+    .box1{
+        padding:10px;
+        background:whitesmoke;
+        margin:10px;
+        font-weight:700p;
+    }
+    
+    
+    </style>
+</head>
+<body>
+
+    <header>
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Contact</button>
+    </header>
+
+    <section class="s1">
+        <h1>Learn CSS Through Projects</h1>
+        <p>This Project Demonstrates CSS Colors, Backgrouds,Flexbox,Box Model, Typography, Shadows, and Responsive Design in one webpage.</p>
+    </section>
+
+    <section class="s2">
+        <h1>CSS Colors</h1>
+        <div class="parent">
+            <div class="box" style="background:red">Red</div>
+            <div class="box" style="background:green">Blue</div>
+            <div class="box" style="background:blue">Green</div>
+            <div class="box" style="background:violet">Violet</div>
+    </div>
+</section>
+<section class="s3">
+    <h1>CSS Box Model</h1>
+    <div class="parent">
+        <div class="card">
+            <h3>Card One</h3>
+            <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+        </div>
+        <div class="card">
+            <h3>Card Two</h3>
+            <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+        </div>
+        <div class="card">
+            <h3>Card Three</h3>
+            <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+        </div>
+    </div>   
+</section>
+<section class="s4">
+    <h1>CSS Fonts</h1>
+    <div>
+        <div class="box1">Light Font Weight</div>
+        <div class="box1">Normal Font Weight</div>
+        <div class="box1">Bold Font Weight</div>
+        
+    </div>
+</section>
+
+<footer style="color:white">2026 CSS Learning Project | Designed for Frontend |</footer>
+</body>
+</html>
